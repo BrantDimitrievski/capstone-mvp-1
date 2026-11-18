@@ -6,7 +6,7 @@ set -euo pipefail
 
 cd "$(dirname "$0")/.."
 OUT="${OUT:-eval/out}"
-JAR=target/secpipe.jar
+JAR="${JAR:-target/secpipe.jar}"  # set JAR=... to test another build
 
 [ -f "$JAR" ] || ./mvnw -q package -DskipTests
 
