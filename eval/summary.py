@@ -206,9 +206,10 @@ if diffs:
     parts.insert(0, f"<h2>Change vs baseline</h2><table><tr><th></th><th>before</th><th>after</th><th></th></tr>{rows}</table>")
 
 page = f"""<!doctype html><html><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
-<title>secpipe eval</title><style>
+<title>SecPipe Eval Scoreboard</title><style>
 :root{{--bg:#fff;--fg:#1d1d1f;--muted:#6e6e73;--line:#e5e5ea;--accent:#2f6fde;--good:#1a7f37;--bad:#c62828}}
-@media (prefers-color-scheme:dark){{:root{{--bg:#16161a;--fg:#ececf1;--muted:#9a9aa3;--line:#2c2c33;--accent:#6c9cff;--good:#4cc36a;--bad:#ff6b6b}}}}
+@media (prefers-color-scheme:dark){{:root:not([data-theme=light]){{--bg:#16161a;--fg:#ececf1;--muted:#9a9aa3;--line:#2c2c33;--accent:#6c9cff;--good:#4cc36a;--bad:#ff6b6b}}}}
+:root[data-theme=dark]{{--bg:#16161a;--fg:#ececf1;--muted:#9a9aa3;--line:#2c2c33;--accent:#6c9cff;--good:#4cc36a;--bad:#ff6b6b}}
 body{{background:var(--bg);color:var(--fg);font:15px/1.5 -apple-system,system-ui,sans-serif;max-width:760px;margin:0 auto;padding:24px 16px}}
 h1{{margin:0 0 4px}} h2{{margin:32px 0 4px;font-size:18px}} .note{{color:var(--muted);margin:0 0 8px}}
 table{{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}}
