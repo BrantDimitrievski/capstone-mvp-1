@@ -1,0 +1,228 @@
+{
+  "samples": {
+    "cwe-22": {
+      "tp": 2,
+      "fn": 0,
+      "fp": 0,
+      "tn": 2,
+      "tpr": 1.0,
+      "fpr": 0.0,
+      "score": 1.0
+    },
+    "cwe-327": {
+      "tp": 1,
+      "fn": 0,
+      "fp": 0,
+      "tn": 1,
+      "tpr": 1.0,
+      "fpr": 0.0,
+      "score": 1.0
+    },
+    "cwe-328": {
+      "tp": 1,
+      "fn": 0,
+      "fp": 0,
+      "tn": 1,
+      "tpr": 1.0,
+      "fpr": 0.0,
+      "score": 1.0
+    },
+    "cwe-502": {
+      "tp": 1,
+      "fn": 0,
+      "fp": 0,
+      "tn": 1,
+      "tpr": 1.0,
+      "fpr": 0.0,
+      "score": 1.0
+    },
+    "cwe-78": {
+      "tp": 2,
+      "fn": 0,
+      "fp": 1,
+      "tn": 1,
+      "tpr": 1.0,
+      "fpr": 0.5,
+      "score": 0.5
+    },
+    "cwe-798": {
+      "tp": 1,
+      "fn": 0,
+      "fp": 0,
+      "tn": 1,
+      "tpr": 1.0,
+      "fpr": 0.0,
+      "score": 1.0
+    },
+    "cwe-89": {
+      "tp": 2,
+      "fn": 0,
+      "fp": 1,
+      "tn": 1,
+      "tpr": 1.0,
+      "fpr": 0.5,
+      "score": 0.5
+    },
+    "all": {
+      "tp": 10,
+      "fn": 0,
+      "fp": 2,
+      "tn": 8,
+      "tpr": 1.0,
+      "fpr": 0.2,
+      "score": 0.8
+    }
+  },
+  "owasp": {
+    "cmdi": {
+      "tp": 113,
+      "fn": 13,
+      "fp": 110,
+      "tn": 15,
+      "tpr": 0.897,
+      "fpr": 0.88,
+      "score": 0.017
+    },
+    "crypto": {
+      "tp": 130,
+      "fn": 0,
+      "fp": 0,
+      "tn": 116,
+      "tpr": 1.0,
+      "fpr": 0.0,
+      "score": 1.0
+    },
+    "hash": {
+      "tp": 89,
+      "fn": 40,
+      "fp": 0,
+      "tn": 107,
+      "tpr": 0.69,
+      "fpr": 0.0,
+      "score": 0.69
+    },
+    "pathtraver": {
+      "tp": 71,
+      "fn": 62,
+      "fp": 57,
+      "tn": 78,
+      "tpr": 0.534,
+      "fpr": 0.422,
+      "score": 0.112
+    },
+    "sqli": {
+      "tp": 272,
+      "fn": 0,
+      "fp": 232,
+      "tn": 0,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "score": 0.0
+    },
+    "all": {
+      "tp": 675,
+      "fn": 115,
+      "fp": 399,
+      "tn": 316,
+      "tpr": 0.854,
+      "fpr": 0.558,
+      "score": 0.296
+    }
+  },
+  "owasp_mutated": {
+    "cmdi": {
+      "tp": 113,
+      "fn": 13,
+      "fp": 110,
+      "tn": 15,
+      "tpr": 0.897,
+      "fpr": 0.88,
+      "score": 0.017
+    },
+    "crypto": {
+      "tp": 130,
+      "fn": 0,
+      "fp": 0,
+      "tn": 116,
+      "tpr": 1.0,
+      "fpr": 0.0,
+      "score": 1.0
+    },
+    "hash": {
+      "tp": 89,
+      "fn": 40,
+      "fp": 0,
+      "tn": 107,
+      "tpr": 0.69,
+      "fpr": 0.0,
+      "score": 0.69
+    },
+    "pathtraver": {
+      "tp": 71,
+      "fn": 62,
+      "fp": 57,
+      "tn": 78,
+      "tpr": 0.534,
+      "fpr": 0.422,
+      "score": 0.112
+    },
+    "sqli": {
+      "tp": 272,
+      "fn": 0,
+      "fp": 232,
+      "tn": 0,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "score": 0.0
+    },
+    "all": {
+      "tp": 675,
+      "fn": 115,
+      "fp": 399,
+      "tn": 316,
+      "tpr": 0.854,
+      "fpr": 0.558,
+      "score": 0.296,
+      "same_verdict": 1.0
+    }
+  },
+  "owasp_injected": {
+    "pathtraver": {
+      "cases": 135,
+      "flagged": 62,
+      "rate": 0.459
+    },
+    "all": {
+      "cases": 490,
+      "flagged": 402,
+      "rate": 0.82
+    },
+    "cmdi": {
+      "cases": 124,
+      "flagged": 109,
+      "rate": 0.879
+    },
+    "sqli": {
+      "cases": 231,
+      "flagged": 231,
+      "rate": 1.0
+    }
+  },
+  "fix_commits": {
+    "vul4j": {
+      "ran": 14,
+      "found": 2,
+      "gone_after_fix": 0
+    },
+    "all": {
+      "ran": 27,
+      "found": 6,
+      "gone_after_fix": 1
+    },
+    "ghsa": {
+      "ran": 13,
+      "found": 4,
+      "gone_after_fix": 1
+    }
+  }
+}

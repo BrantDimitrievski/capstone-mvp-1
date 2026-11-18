@@ -28,6 +28,19 @@ the two other ideas from the oct 21 meeting, done on owasp benchmark itself (the
   the file is now really vulnerable but the benchmark answer key still says safe, so memory would say safe
 we don't reorder statements inside methods, too easy to change what the code does by accident.
 
+## checking a change (start here)
+
+one command runs everything and compares it to the saved numbers in `baseline.json`:
+
+```bash
+BENCH=~/BenchmarkJava bash eval/run_all.sh          # ~2 min, add FIX=1 for the 29 fix commits (slow)
+JAR=/full/path/to/secpipe.jar BENCH=~/BenchmarkJava bash eval/run_all.sh   # test another build
+```
+
+it prints what got better or worse and exits 1 if any score dropped by more than 2 points.
+`eval/out/scoreboard.html` shows all the results on one page (good for demos).
+if a change is an improvement, update the baseline with `python3 eval/summary.py --save-baseline` and commit it.
+
 ## running it
 
 needs jdk 21+, git, python 3. run from the repo root.
@@ -54,6 +67,7 @@ results go to `eval/out/` (ignored by git). each run prints a score table.
 - `score_samples.py`, `score_fix_commits.py`, `sarif_util.py` - scoring
 - `mutate/Mutator.java` - makes the mutated / injected copies (uses javaparser from secpipe.jar, no extra deps)
 - `mutate/run_mutations.sh`, `mutate/score_mutations.py` - run + compare
+- `run_all.sh`, `summary.py`, `baseline.json` - run everything, compare to the last saved numbers, make the scoreboard
 
 ## notes
 

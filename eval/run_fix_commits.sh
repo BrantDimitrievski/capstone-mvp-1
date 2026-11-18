@@ -14,7 +14,7 @@ cd "$(dirname "$0")/.."
 ROOT=$(pwd)
 OUT="${OUT:-eval/out}/fix-commits"
 REPOS="${REPOS:-$HOME/.cache/secpipe-eval/repos}"
-JAR="$ROOT/target/secpipe.jar"
+JAR="${JAR:-$ROOT/target/secpipe.jar}"  # set JAR=... to test another build
 
 [ -f "$JAR" ] || ./mvnw -q package -DskipTests
 mkdir -p "$OUT" "$REPOS"

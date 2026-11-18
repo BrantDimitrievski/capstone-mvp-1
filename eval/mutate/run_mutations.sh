@@ -8,7 +8,7 @@ cd "$(dirname "$0")/../.."
 BENCH="${BENCH:?set BENCH to your BenchmarkJava clone}"
 OUT="${OUT:-eval/out}/mutations"
 SEED="${SEED:-4907}"
-JAR=target/secpipe.jar
+JAR="${JAR:-target/secpipe.jar}"  # set JAR=... to test another build
 
 [ -f "$JAR" ] || ./mvnw -q package -DskipTests
 
